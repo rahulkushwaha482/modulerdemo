@@ -1,0 +1,5 @@
+package com.example.profile_module
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
